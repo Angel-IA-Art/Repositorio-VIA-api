@@ -1,0 +1,7 @@
+cd//sdcard/RENDERVIA-API.
+git init
+git add .
+git commit -m "Versión inicial"
+git branch -M main
+git remote add origin https://github.com/Angel-IA-Art/Repositorio-VIA-api
+git push -u origin main
