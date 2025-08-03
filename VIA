@@ -1,4 +1,4 @@
-cd//sdcard/RENDERVIA-API.
+cd//sdcard/RENDERVIA-API./
 git init
 git add .
 git commit -m "Versión inicial"
